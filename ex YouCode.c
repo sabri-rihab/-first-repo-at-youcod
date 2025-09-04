@@ -226,54 +226,21 @@ int main() {
 
 
 
-// Online C compiler to run C program online
+/*---------------------- inverse--------------------*/
 #include <stdio.h>
 #include <ctype.h>
-#include <string.h>
 
-#include <stdio.h>
-#include <string.h>
+
 int main() {
-    // Write C code here
-    char titreL[30],auteurL[30],prixL[30],quantiteL[30];
-    int x=1;
-    char Titres[4]={};
-    char Autaurs[4]={};
-    char Prix[4]={};
-    char Qantites={};
+    int num, result;
+    printf("enter a number :");
+    scanf("%i",&num);
+    
+    while(num%10 != 0){
+        result = num%10;
+        num = (num - result)/10;
+        printf("%i", result);
 
-    
-    printf("enter le titre du livre :");
-    scanf("%c",&titreL);
-    fgets(titreL, sizeof(titreL), stdin);
-    titreL[strcspn(titreL, "\n")] = 0;
-    
-    printf("enter l'auteur du livre :");
-    scanf("%c",&auteurL);
-    fgets(auteurL, sizeof(auteurL),stdin);
-    auteurL[strcspn(auteurL, "\n")] = 0;
-    
-    printf("enter le prix du livre :");
-    scanf("%c",&prixL);
-    fgets(prixL, sizeof(prixL), stdin);
-    prixL[strcspn(prixL, "\n")] = 0;
-    
-    printf("enter la quantité du livre :");
-    scanf("%c",&quantiteL);
-    quantiteL[strcspn(quantiteL, "\n")] = 0;
-    
-    
-    printf("TTitre\tauteur\tprix\tquantité");
-    for(int i=0; i<x ;i++){
-            printf("%c\t", Livre[i]);
-            printf("%c\t", Titres[i]);
-            printf("%c\t", Prix[i]);
-            printf("%c\n", Qantites[i]);
-            
-
-        
     }
-
-
-    return 0;
+    
 }
